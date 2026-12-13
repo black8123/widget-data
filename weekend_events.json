@@ -1,243 +1,373 @@
 {
  "version": 1,
- "weekend": "2026-12-12",
- "generated": "2026-12-07T06:10:07+09:00",
+ "weekend": "2026-12-19",
+ "generated": "2026-12-14T05:38:56+09:00",
  "area": "奈良・京都・大阪",
  "note": "日時は公式ページで必ず確認してください。雨天などで変更になる場合があります。",
  "events": [
   {
-   "title": "安堵町産業フェスティバル",
-   "place": "安堵中央公園",
-   "area": "安堵町",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "行事",
-   "note": "12/13のみ",
-   "url": "https://www.walkerplus.com/event/ar0729e624870/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e624870/"
-   ]
-  },
-  {
-   "title": "大安寺 阿字観瞑想",
-   "place": "大安寺",
+   "title": "奈良駅前広場マルシェ",
+   "place": "JR奈良駅東口前広場",
    "area": "奈良市",
    "pref": "奈良",
-   "time": "午前",
+   "time": "10:00〜16:00",
    "dates": [
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "tag": "体験",
-   "note": "毎月第2日曜",
-   "url": "https://www.iwafu.com/jp/events/1029865",
+   "tag": "グルメ",
+   "note": "12/19・20",
+   "url": "https://www.walkerplus.com/event/ar0729e610295/",
    "sources": [
-    "https://www.iwafu.com/jp/events/1029865"
+    "https://www.walkerplus.com/event/ar0729e610295/",
+    "https://www.nta.co.jp/kokunai/special/eventinfo/10639914.htm"
    ]
   },
   {
-   "title": "豊嶋泰嗣 演奏活動40周年記念公演",
-   "place": "京都府立府民ホール アルティ",
-   "area": "京都市上京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12・26",
-   "url": "https://www.walkerplus.com/event/ar0726e617968/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e617968/"
-   ]
-  },
-  {
-   "title": "さきしまコスモタワー チャリティフリマ",
-   "place": "大阪府咲洲庁舎 1F",
-   "area": "大阪市住之江区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "行事",
-   "note": "12/13のみ",
-   "url": "https://www.walkerplus.com/event/ar0727e610517/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e610517/"
-   ]
-  },
-  {
-   "title": "ばらいけ公園 de フリマ",
-   "place": "原池公園",
-   "area": "堺市中区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "行事",
-   "note": "12/12のみ",
-   "url": "https://www.walkerplus.com/event/ar0727e610527/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e610527/"
-   ]
-  },
-  {
-   "title": "HandMade In Japan Fes' 大阪",
-   "place": "インテックス大阪",
-   "area": "大阪市住之江区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/12・13",
-   "url": "https://www.walkerplus.com/event/ar0727e618400/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e618400/"
-   ]
-  },
-  {
-   "title": "桜井イルミネーション",
-   "place": "桜井駅南口・北口",
+   "title": "山の辺 三輪の雑貨市",
+   "place": "大神神社 無料駐車場横の広場",
    "area": "桜井市",
+   "pref": "奈良",
+   "time": "9:30〜16:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/19・20、雨天中止",
+   "url": "https://www.walkerplus.com/event/ar0729e579665/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e579665/"
+   ]
+  },
+  {
+   "title": "イオンタウン富雄南フリマ",
+   "place": "イオンタウン富雄南 駐車場",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "10:00〜15:00",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/20のみ",
+   "url": "https://event.tsukuroi.app/ja/markets/aeontown-tomiominami-nadeshiko-furima",
+   "sources": [
+    "https://event.tsukuroi.app/ja/markets/aeontown-tomiominami-nadeshiko-furima"
+   ]
+  },
+  {
+   "title": "大和西大寺駅前クリスマスフリマ＆マルシェ",
+   "place": "大和西大寺駅前",
+   "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/20のみ",
+   "url": "https://fmfm.jp/event/detail/20088",
+   "sources": [
+    "https://fmfm.jp/area/nara"
+   ]
+  },
+  {
+   "title": "POP×STEP Market",
+   "place": "奈良町物語館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/19・20",
+   "url": "https://fmfm.jp/event/detail/17789",
+   "sources": [
+    "https://fmfm.jp/area/nara"
+   ]
+  },
+  {
+   "title": "イズミヤ広陵店フリーマーケット",
+   "place": "イズミヤSC広陵 1階平面駐車場",
+   "area": "広陵町",
+   "pref": "奈良",
+   "time": "9:30〜15:00",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "グルメ",
+   "note": "12/26のみ、雨天中止",
+   "url": "https://www.walkerplus.com/event/ar0729e627186/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e627186/",
+    "https://fmfm.jp/area/nara"
+   ]
+  },
+  {
+   "title": "きらめきマルシェin馬見クリスマス",
+   "place": "奈良県営馬見丘陵公園",
+   "area": "河合町",
+   "pref": "奈良",
+   "time": "15:00〜21:00",
+   "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "tag": "夜",
-   "note": "2027/1/29まで",
-   "url": "https://www.walkerplus.com/event/ar0729e19250/",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0729e449839/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e19250/"
+    "https://www.walkerplus.com/event/ar0729e449839/"
    ]
   },
   {
-   "title": "飛鳥資料館 秋期特別展",
-   "place": "飛鳥資料館",
-   "area": "明日香村",
+   "title": "KASHIHARA Christmas Market 2026",
+   "place": "イオンモール橿原 ウエスト・ビレッジ",
+   "area": "橿原市",
    "pref": "奈良",
-   "time": "",
+   "time": "11:30〜21:00",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0729e613581/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e613581/"
-   ]
-  },
-  {
-   "title": "おぎの美術館",
-   "place": "平城宮跡歴史公園",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0729e616050/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e616050/"
-   ]
-  },
-  {
-   "title": "企画展「天皇陵の近世近代」",
-   "place": "奈良大学博物館",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/14まで",
-   "url": "https://www.walkerplus.com/event/ar0729e622246/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e622246/"
-   ]
-  },
-  {
-   "title": "没後25年 上村松篁展",
-   "place": "松伯美術館",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
-   "tag": "展覧会",
-   "note": "12/20まで",
-   "url": "https://www.walkerplus.com/event/ar0729e606999/",
+   "tag": "グルメ",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0729e625585/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e606999/"
+    "https://www.walkerplus.com/event/ar0729e625585/"
    ]
   },
   {
-   "title": "古瓦との出会い10 東大寺の古瓦",
-   "place": "帝塚山大学附属博物館",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/26まで",
-   "url": "https://www.walkerplus.com/event/ar0729e616448/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e616448/"
-   ]
-  },
-  {
-   "title": "豊臣兄弟！ 大和郡山 大河ドラマ館",
-   "place": "DMG MORI やまと郡山城ホール",
+   "title": "大和郡山イルミネーション2026",
+   "place": "DMG MORIやまと郡山城ホール",
    "area": "大和郡山市",
    "pref": "奈良",
-   "time": "10:00〜17:00",
+   "time": "日没〜21:30",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "tag": "展覧会",
-   "note": "2027/1/22まで",
-   "url": "https://www.walkerplus.com/event/ar0729e578033/",
+   "tag": "夜",
+   "note": "1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0729e624503/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e578033/"
+    "https://www.walkerplus.com/event/ar0729e624503/"
    ]
   },
   {
-   "title": "歴史リアル謎解き「謎の城」in 郡山城",
-   "place": "郡山城跡・城下町",
+   "title": "イルミネーションinかしはら",
+   "place": "近鉄大和八木駅一帯",
+   "area": "橿原市",
+   "pref": "奈良",
+   "time": "17:00〜翌0:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/31まで",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10645893.htm",
+   "sources": [
+    "https://www.nta.co.jp/kokunai/special/eventinfo/nara.htm",
+    "https://rurubu.jp/andmore/article/5099"
+   ]
+  },
+  {
+   "title": "天理市光の祭典2026",
+   "place": "田井庄池公園",
+   "area": "天理市",
+   "pref": "奈良",
+   "time": "17:00〜22:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/16まで",
+   "url": "https://www.walkerplus.com/event/ar0729e17646/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e17646/"
+   ]
+  },
+  {
+   "title": "桜井イルミネーション",
+   "place": "桜井駅周辺",
+   "area": "桜井市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/29まで",
+   "url": "https://weathernews.jp/illumi/spot/3802004/",
+   "sources": [
+    "https://weathernews.jp/illumi/area/nara/"
+   ]
+  },
+  {
+   "title": "たかのはらイルミネーション",
+   "place": "近鉄高の原駅近く（右京1丁目）",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "17:00〜22:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2/14まで",
+   "url": "https://weathernews.jp/illumi/spot/9009825/",
+   "sources": [
+    "https://weathernews.jp/illumi/spot/9009825/"
+   ]
+  },
+  {
+   "title": "おうちでキナリエ",
+   "place": "下北山スポーツ公園ほか村内各地",
+   "area": "下北山村",
+   "pref": "奈良",
+   "time": "17:00〜24:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/31まで",
+   "url": "https://www.walkerplus.com/event/ar0729e627066/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e627066/"
+   ]
+  },
+  {
+   "title": "PRISON BY NIGHT（ナイトミュージアム）",
+   "place": "奈良監獄ミュージアム by 星野リゾート",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "18:00〜21:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/31まで",
+   "url": "https://www.walkerplus.com/event/ar0729e623027/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e623027/"
+   ]
+  },
+  {
+   "title": "木下大サーカス 奈良橿原公演",
+   "place": "イオンモール橿原 特設会場",
+   "area": "橿原市",
+   "pref": "奈良",
+   "time": "土11:00・14:00／日10:00・13:00・15:50",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "1/31まで",
+   "url": "https://www.walkerplus.com/event/ar0729e615064/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e615064/"
+   ]
+  },
+  {
+   "title": "ワンダーリンク（屋外スケート）",
+   "place": "イオンモール橿原 ウエスト・ビレッジ",
+   "area": "橿原市",
+   "pref": "奈良",
+   "time": "11:00〜21:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/26〜28休業",
+   "url": "https://www.walkerplus.com/event/ar0729e625588/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e625588/"
+   ]
+  },
+  {
+   "title": "浜焼き 殻まで愛して",
+   "place": "イオンモール奈良登美ヶ丘",
+   "area": "生駒市",
+   "pref": "奈良",
+   "time": "11:00〜21:00",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "12/25〜1/18",
+   "url": "https://www.walkerplus.com/event/ar0729e627078/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e627078/"
+   ]
+  },
+  {
+   "title": "JINTO 野球グローブ端革ワークショップ",
+   "place": "イオンモール奈良登美ヶ丘",
+   "area": "生駒市",
+   "pref": "奈良",
+   "time": "10:00〜21:00",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/22〜1/4",
+   "url": "https://www.walkerplus.com/event/ar0729e626863/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626863/"
+   ]
+  },
+  {
+   "title": "Pokemonわくわくワークショップ",
+   "place": "イオンモール大和郡山",
+   "area": "大和郡山市",
+   "pref": "奈良",
+   "time": "10:30〜17:00",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/26・27",
+   "url": "https://www.walkerplus.com/event/ar0729e626579/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626579/"
+   ]
+  },
+  {
+   "title": "謎解きゲーム「謎の城」in 郡山城",
+   "place": "郡山城跡および城下町",
    "area": "大和郡山市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -249,16 +379,36 @@
    ]
   },
   {
-   "title": "まほろば飛鳥・あおによし平城 クイズスタンプラリー",
-   "place": "平城宮跡歴史公園",
+   "title": "豊臣兄弟！大和郡山 大河ドラマ館",
+   "place": "DMG MORIやまと郡山城ホール",
+   "area": "大和郡山市",
+   "pref": "奈良",
+   "time": "10:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/28〜1/4休館",
+   "url": "https://www.walkerplus.com/event/ar0729e578033/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e578033/",
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "LINEクイズ・スタンプラリー2026",
+   "place": "平城宮跡歴史公園ほか",
    "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "12/27まで",
@@ -268,477 +418,1250 @@
    ]
   },
   {
-   "title": "木下大サーカス",
-   "place": "イオンモール橿原",
-   "area": "橿原市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "2027/1/31まで",
-   "url": "https://www.walkerplus.com/event/ar0729e615064/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e615064/"
-   ]
-  },
-  {
    "title": "奥大和謎解きラリー",
    "place": "奥大和エリア",
    "area": "高取町",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
-   "note": "2027/1/31まで",
+   "note": "1/31まで",
    "url": "https://www.walkerplus.com/event/ar0729e613602/",
    "sources": [
     "https://www.walkerplus.com/event/ar0729e613602/"
    ]
   },
   {
-   "title": "養老瑞水行幸記（歴史体験演劇）",
-   "place": "平城宮いざない館",
+   "title": "没後25年 上村松篁展",
+   "place": "松伯美術館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "10:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://www.walkerplus.com/event/ar0729e606999/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e606999/"
+   ]
+  },
+  {
+   "title": "古瓦との出会い10－東大寺の古瓦－",
+   "place": "帝塚山大学附属博物館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "9:30〜16:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-26"
+   ],
+   "tag": "展覧会",
+   "note": "12/26まで、日曜休館",
+   "url": "https://www.walkerplus.com/event/ar0729e616448/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e616448/"
+   ]
+  },
+  {
+   "title": "市民大学講座「東大寺の発掘調査と出土瓦」",
+   "place": "帝塚山大学 東生駒キャンパス",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "14:00〜15:30",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "体験",
+   "note": "12/26のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e616446/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e616446/"
+   ]
+  },
+  {
+   "title": "特別企画展 歌舞音曲の美術",
+   "place": "大和文華館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "10:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/24まで",
+   "url": "https://www.walkerplus.com/event/ar0729e626776/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626776/"
+   ]
+  },
+  {
+   "title": "春日若宮おん祭の信仰と美術",
+   "place": "奈良国立博物館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "9:30〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/17まで",
+   "url": "https://www.tokyoartbeat.com/events/-/Kasuga-Wakamiya-Onmatsuri-Art-and-Devotion/73-AF6-C57/2026-12-12",
+   "sources": [
+    "https://www.tokyoartbeat.com/events/-/Kasuga-Wakamiya-Onmatsuri-Art-and-Devotion/73-AF6-C57/2026-12-12"
+   ]
+  },
+  {
+   "title": "古都・奈良の和裁展",
+   "place": "平城宮いざない館 企画展示室",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "9:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/19開幕",
+   "url": "https://www.walkerplus.com/event/ar0729e626017/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626017/"
+   ]
+  },
+  {
+   "title": "和裁展 ギャラリートーク＆トークディスカッション",
+   "place": "平城宮いざない館 企画展示室",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "13:00〜／14:00〜",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/20",
+   "url": "https://www.walkerplus.com/event/ar0729e626104/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626104/",
+    "https://www.enjoytokyo.jp/event/2095191/"
+   ]
+  },
+  {
+   "title": "奈良の春日山原始林のトビラ（講座）",
+   "place": "平城宮いざない館 多目的室",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "14:00〜15:30",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "自然",
+   "note": "12/20のみ・要申込",
+   "url": "https://www.walkerplus.com/event/ar0729e626225/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626225/"
+   ]
+  },
+  {
+   "title": "平城宮跡いきものレンジャー 冬のチョウ",
+   "place": "平城宮跡歴史公園",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "9:00〜15:30",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "自然",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e626153/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e626153/"
+   ]
+  },
+  {
+   "title": "特別展「女性作家の先駆者たち」",
+   "place": "奈良県立万葉文化館",
+   "area": "明日香村",
+   "pref": "奈良",
+   "time": "10:00〜17:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/19開幕",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10653462.htm",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/2092483/",
+    "https://www.nta.co.jp/kokunai/special/eventinfo/nara.htm"
+   ]
+  },
+  {
+   "title": "美術講演会「美術品収集の楽しみ」",
+   "place": "奈良県立万葉文化館",
+   "area": "明日香村",
+   "pref": "奈良",
+   "time": "11:00〜12:00",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "体験",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e623898/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e623898/"
+   ]
+  },
+  {
+   "title": "ひつじの絵を描こう！",
+   "place": "奈良県立万葉文化館 エントランス",
+   "area": "明日香村",
+   "pref": "奈良",
+   "time": "10:30〜11:30",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e623900/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e623900/"
+   ]
+  },
+  {
+   "title": "わんにゃんクリスマスパーティー",
+   "place": "ピースワンコ・ジャパン生駒譲渡センター",
+   "area": "生駒市",
+   "pref": "奈良",
+   "time": "11:00〜15:00",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e625097/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e625097/"
+   ]
+  },
+  {
+   "title": "シンポジウム「戦国武将と法隆寺」",
+   "place": "いかるがホール",
+   "area": "斑鳩町",
+   "pref": "奈良",
+   "time": "13:00〜16:00",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e619602/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e619602/"
+   ]
+  },
+  {
+   "title": "wacci Hall Tour 奈良公演",
+   "place": "なら100年会館 大ホール",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "17:30〜",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "12/26のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e613561/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e613561/"
+   ]
+  },
+  {
+   "title": "Ensemble Gala「Gala Theater」",
+   "place": "奈良県橿原文化会館",
+   "area": "橿原市",
+   "pref": "奈良",
+   "time": "16:00〜18:30",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/26のみ・無料",
+   "url": "https://www.walkerplus.com/event/ar0729e604142/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e604142/"
+   ]
+  },
+  {
+   "title": "セントシンディアンサンブル吹奏楽コンサート",
+   "place": "大和高田さざんかホール",
+   "area": "大和高田市",
+   "pref": "奈良",
+   "time": "14:00〜16:00",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/27のみ",
+   "url": "https://www.walkerplus.com/event/ar0729e620700/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e620700/"
+   ]
+  },
+  {
+   "title": "ジョイフルベルズ ハンドベルXmasコンサート",
+   "place": "ならまちセンター 市民ホール",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "14:00〜",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://sogozaidan.nara.jp/9383/",
+   "sources": [
+    "https://sogozaidan.nara.jp/9383/",
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "つくろう、繕う場（針しごと）",
+   "place": "ならまちセンター コトナラボ",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "13:00〜16:00",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "体験",
+   "note": "12/19のみ",
+   "url": "https://sogozaidan.nara.jp/9817/",
+   "sources": [
+    "https://sogozaidan.nara.jp/9817/"
+   ]
+  },
+  {
+   "title": "入江泰吉旧居 コーディネーター案内",
+   "place": "入江泰吉旧居",
    "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/20は午前のみ",
+   "url": "https://sogozaidan.nara.jp/9784/",
+   "sources": [
+    "https://sogozaidan.nara.jp/9784/"
+   ]
+  },
+  {
+   "title": "なら華邨賞 三人展",
+   "place": "杉岡華邨書道美術館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/11まで",
+   "url": "https://sogozaidan.nara.jp/9403/",
+   "sources": [
+    "https://sogozaidan.nara.jp/9403/"
+   ]
+  },
+  {
+   "title": "能登応援 出張炉ばた in 新大宮",
+   "place": "近鉄新大宮駅南側 特設会場",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "12/27まで",
+   "url": "https://kobebrighten.com/ja/events/noto-robata-shinomiya/",
+   "sources": [
+    "https://kobebrighten.com/ja/events/nara/"
+   ]
+  },
+  {
+   "title": "紙博 & こむぎフェス in 奈良",
+   "place": "奈良県コンベンションセンター",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/19・20",
+   "url": "https://kobebrighten.com/ja/events/kamihaku-komugi-fes-nara/",
+   "sources": [
+    "https://kobebrighten.com/ja/events/nara/"
+   ]
+  },
+  {
+   "title": "奈良市教育センター冬まつり",
+   "place": "はぐくみセンター 9階",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "tag": "体験",
-   "note": "2027/3/20まで",
-   "url": "https://www.walkerplus.com/event/ar0729e616058/",
+   "note": "12/19・20",
+   "url": "https://kobebrighten.com/ja/events/nara-kyoiku-center-fuyu-matsuri/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e616058/"
+    "https://kobebrighten.com/ja/events/nara/"
    ]
   },
   {
-   "title": "壷阪寺の紅葉",
-   "place": "壷阪寺",
-   "area": "高取町",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "自然",
-   "note": "12月中旬まで",
-   "url": "https://www.walkerplus.com/event/ar0729e393036/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e393036/"
-   ]
-  },
-  {
-   "title": "大和郡山イルミネーション2026",
-   "place": "DMG MORIやまと郡山城ホール",
-   "area": "大和郡山市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "2027/1/11まで",
-   "url": "https://www.walkerplus.com/event/ar0729e624503/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e624503/"
-   ]
-  },
-  {
-   "title": "PRISON BY NIGHT（奈良監獄ナイトミュージアム）",
-   "place": "奈良監獄ミュージアム",
+   "title": "おいしいぞ、奈良。冬の地産地消フェア",
+   "place": "奈良市役所南側芝生広場",
    "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
+    "2026-12-19"
    ],
-   "tag": "夜",
-   "note": "12/4〜2027/1/31",
-   "url": "https://www.walkerplus.com/event/ar0729e623027/",
+   "tag": "グルメ",
+   "note": "12/19のみ",
+   "url": "https://kobebrighten.com/ja/events/nara-chisan-chisho-fair-winter/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e623027/"
+    "https://kobebrighten.com/ja/events/nara/"
    ]
   },
   {
-   "title": "吉野山の紅葉",
-   "place": "吉野山",
-   "area": "吉野町",
+   "title": "第77回奈良県美術展覧会",
+   "place": "奈良県立美術館",
+   "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "tag": "自然",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0729e618286/",
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://kobebrighten.com/ja/events/nara-kenten/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0729e618286/"
+    "https://kobebrighten.com/ja/events/nara/"
    ]
   },
   {
-   "title": "瑠璃光院の紅葉",
-   "place": "瑠璃光院",
+   "title": "飛鳥トラベル presented by QuizKnock",
+   "place": "飛鳥・藤原エリア",
+   "area": "明日香村",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "3/31まで",
+   "url": "https://kobebrighten.com/ja/events/asuka-travel-quizknock/",
+   "sources": [
+    "https://kobebrighten.com/ja/events/nara/"
+   ]
+  },
+  {
+   "title": "三遊亭好二郎 落語会 in 奈良",
+   "place": "漢國神社",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "15:00〜",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/26のみ",
+   "url": "https://wagei.deci.jp/wordpress/engei/calendar/2026-12/",
+   "sources": [
+    "https://wagei.deci.jp/wordpress/engei/calendar/2026-12/"
+   ]
+  },
+  {
+   "title": "御所クリスマスコンサート",
+   "place": "アザレアホール（御所市文化ホール）",
+   "area": "御所市",
+   "pref": "奈良",
+   "time": "14:00〜",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://teket.jp/14234/71649",
+   "sources": [
+    "https://www.concertsquare.jp/concert/prefecture/nara"
+   ]
+  },
+  {
+   "title": "ベートーヴェン没後200年プレコンサートvol.3",
+   "place": "秋篠音楽堂",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "14:00〜",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://www.concertsquare.jp/blog/2026/202611236441312.html",
+   "sources": [
+    "https://www.concertsquare.jp/concert/prefecture/nara"
+   ]
+  },
+  {
+   "title": "第31回 天理の第九演奏会",
+   "place": "やまのべホール（天理市民会館）",
+   "area": "天理市",
+   "pref": "奈良",
+   "time": "14:00〜",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/27のみ",
+   "url": "https://www.city.tenri.nara.jp/kakuka/kurasibunkabu/shiminkaikan/yamanobe/eventinfo.html",
+   "sources": [
+    "https://www.concertsquare.jp/concert/prefecture/nara",
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "ゆるっと楽しむ冬のよさこい祭2026",
+   "place": "平城宮跡 遣唐使船前ステージ広場",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://narayosakoi.com/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "秀長と郡山のあゆみ",
+   "place": "郡山城跡 東多聞櫓",
+   "area": "大和郡山市",
+   "pref": "奈良",
+   "time": "10:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/31まで",
+   "url": "https://yamatoji.nara-kankou.or.jp/03history/07castle/02west_area/koriyamajoseki/event/c82dmziky2/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "舎人親王像 特別公開",
+   "place": "松尾寺",
+   "area": "大和郡山市",
+   "pref": "奈良",
+   "time": "9:00〜16:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20まで",
+   "url": "https://inori.nara-kankou.or.jp/inori/hihou/matsuodera/event/qlwfa0gj79/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "そざいきち はかる くらべる たしかめる",
+   "place": "なら歴史芸術文化村",
+   "area": "天理市",
+   "pref": "奈良",
+   "time": "10:30〜／13:30〜",
+   "dates": [
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "日曜開催・0〜6歳",
+   "url": "https://www.pref.nara.lg.jp/site/bunkamura/kids/sozaikichi/2026_hakarukuraberutashikameru.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "當麻寺中之坊 秋季企画展",
+   "place": "當麻寺中之坊",
+   "area": "葛城市",
+   "pref": "奈良",
+   "time": "9:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://inori.nara-kankou.or.jp/inori/hihou/taimaderanakanobo/event/92ubcjbidm/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "安倍文殊院 冬の寺宝展",
+   "place": "安倍文殊院 金閣浮御堂",
+   "area": "桜井市",
+   "pref": "奈良",
+   "time": "9:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/31まで",
+   "url": "https://inori.nara-kankou.or.jp/inori/hihou/abemonjuin/event/v56u2ix3di/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "ウィンターイルミネーション「光と森のSymphony」",
+   "place": "イオンモール橿原 noNIWA広場",
+   "area": "橿原市",
+   "pref": "奈良",
+   "time": "16:30〜21:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "",
+   "url": "https://kashihara.aeonmall.jp/lp/2026winter-info/",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "まもり つたえる 五條の文化財",
+   "place": "市立五條文化博物館",
+   "area": "五條市",
+   "pref": "奈良",
+   "time": "9:00〜17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://www.city.gojo.lg.jp/kankou/event/hakubutukan/19803.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "どんぐりを集めよう",
+   "place": "うだ・アニマルパーク",
+   "area": "宇陀市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "自然",
+   "note": "12/20まで",
+   "url": "https://www.pref.nara.lg.jp/n009/20847.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/nd9caf1cb3725"
+   ]
+  },
+  {
+   "title": "京の都クリスマスマーケットin木屋町",
+   "place": "立誠ひろば",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "11:00-20:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/19-20のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16053",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16053"
+   ]
+  },
+  {
+   "title": "the place of north クリスマスイベント2026",
+   "place": "京都ノーザンチャーチ北山教会・北山ル・アンジェ教会",
    "area": "京都市左京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "tag": "自然",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0726e416761/",
+   "tag": "夜",
+   "note": "12/19-20のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=11195",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e416761/"
+    "https://ja.kyoto.travel/event/single.php?event_id=11195"
    ]
   },
   {
-   "title": "仁和寺 紅葉雲海ライトアップ",
-   "place": "仁和寺",
+   "title": "冬ねぶた祭り",
+   "place": "太秦映画村",
    "area": "京都市右京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "夜",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0726e616015/",
+   "note": "12/19から2027/2/28まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16101",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e616015/"
+    "https://ja.kyoto.travel/event/single.php?event_id=16101"
    ]
   },
   {
-   "title": "高台寺 秋の夜間特別拝観",
-   "place": "高台寺",
-   "area": "京都市東山区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "夜",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0726e614012/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e614012/"
-   ]
-  },
-  {
-   "title": "T/CU/CUT",
-   "place": "art space co-jin",
-   "area": "京都市上京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0726e612056/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e612056/"
-   ]
-  },
-  {
-   "title": "びっくり構図展",
+   "title": "小林かいちと象徴主義展",
    "place": "細辻伊兵衛美術館",
    "area": "京都市中京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "展覧会",
-   "note": "12/15まで",
-   "url": "https://www.walkerplus.com/event/ar0726e609519/",
+   "note": "12/18から2027/5/11まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15888",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e609519/"
+    "https://ja.kyoto.travel/event/single.php?event_id=15888"
    ]
   },
   {
-   "title": "ジェイアール京都伊勢丹のクリスマス",
-   "place": "ジェイアール京都伊勢丹",
-   "area": "京都市下京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "行事",
-   "note": "12/25まで",
-   "url": "https://www.walkerplus.com/event/ar0726e623593/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e623593/"
-   ]
-  },
-  {
-   "title": "京都 秋めぐりパスポート",
-   "place": "永観堂・醍醐寺ほか7寺院",
-   "area": "京都市山科区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "12/27まで",
-   "url": "https://www.walkerplus.com/event/ar0726e619430/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e619430/"
-   ]
-  },
-  {
-   "title": "嵯峨野トロッコ列車 光の幻想列車",
-   "place": "嵯峨野トロッコ列車",
-   "area": "京都市右京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/29まで",
-   "url": "https://www.walkerplus.com/event/ar0726e449844/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e449844/"
-   ]
-  },
-  {
-   "title": "愛のカタチ 幻の春画《稚児草紙》",
-   "place": "福田美術館",
-   "area": "京都市右京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/17まで",
-   "url": "https://www.walkerplus.com/event/ar0726e605281/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e605281/"
-   ]
-  },
-  {
-   "title": "没後100年 クロード・モネ展",
-   "place": "大山崎山荘美術館",
-   "area": "大山崎町",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/4/11まで",
-   "url": "https://www.walkerplus.com/event/ar0726e583819/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e583819/"
-   ]
-  },
-  {
-   "title": "仁和寺の紅葉",
-   "place": "仁和寺",
-   "area": "京都市右京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "自然",
-   "note": "12月中旬まで",
-   "url": "https://www.walkerplus.com/event/ar0726e616016/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e616016/"
-   ]
-  },
-  {
-   "title": "京都御苑の紅葉",
-   "place": "京都御苑",
-   "area": "京都市上京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "自然",
-   "note": "12月中旬まで",
-   "url": "https://www.walkerplus.com/event/ar0726e373495/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e373495/"
-   ]
-  },
-  {
-   "title": "ホテルオークラ京都 ウインターイルミネーション",
-   "place": "ホテルオークラ京都",
+   "title": "ジミー大西「ホームタウン」京都展",
+   "place": "京都文化博物館",
    "area": "京都市中京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "tag": "夜",
+   "tag": "展覧会",
+   "note": "2027/2/7まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15580",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15580"
+   ]
+  },
+  {
+   "title": "永井豪展 ETERNAL SPIRITS",
+   "place": "京都文化博物館",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
    "note": "2027/1/11まで",
-   "url": "https://www.walkerplus.com/event/ar0726e449559/",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15403",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e449559/"
+    "https://ja.kyoto.travel/event/single.php?event_id=15403"
    ]
   },
   {
-   "title": "ジュエリーは、誰を夢みる",
-   "place": "京都国立近代美術館",
-   "area": "京都市左京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/17まで",
-   "url": "https://www.walkerplus.com/event/ar0726e611558/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e611558/"
-   ]
-  },
-  {
-   "title": "企画展「あっちもこっちもスズキさん」",
-   "place": "京都水族館",
-   "area": "京都市下京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/28まで",
-   "url": "https://www.walkerplus.com/event/ar0726e618243/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e618243/"
-   ]
-  },
-  {
-   "title": "「絵で知る、もっと楽しむ京都」展",
-   "place": "嵯峨嵐山文華館",
-   "area": "京都市右京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/2/28まで",
-   "url": "https://www.walkerplus.com/event/ar0726e611360/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e611360/"
-   ]
-  },
-  {
-   "title": "清永安雄 作品展『天花』",
-   "place": "京都写真美術館 ギャラリー・ジャパネスク",
-   "area": "京都市東山区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/27まで",
-   "url": "https://www.walkerplus.com/event/ar0726e612098/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e612098/"
-   ]
-  },
-  {
-   "title": "浄住寺の紅葉",
-   "place": "浄住寺",
+   "title": "冬のナイトファーム2026",
+   "place": "BNRファーム",
    "area": "京都市西京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "tag": "自然",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0726e518336/",
+   "tag": "夜",
+   "note": "12/18から2027/1/31まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=13063",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e518336/"
+    "https://ja.kyoto.travel/event/single.php?event_id=13063"
    ]
   },
   {
-   "title": "所蔵品展「西陣織 寛永行幸に想いを馳せて」",
-   "place": "西陣織会館",
-   "area": "京都市上京区",
+   "title": "Illumi-station",
+   "place": "叡山電車 八瀬比叡山口駅",
+   "area": "京都市左京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/2/14まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=13484",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=13484"
+   ]
+  },
+  {
+   "title": "吉積英子個展『砂漠の聲』アクースモニウム版上演",
+   "place": "ロームシアター京都",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "夜",
+   "note": "12/19のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15776",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15776"
+   ]
+  },
+  {
+   "title": "DoitJAZZ! 20th Anniversary meets N.S. DANCEMBLE",
+   "place": "CLUB METRO",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "夜",
+   "note": "12/19のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15565",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15565"
+   ]
+  },
+  {
+   "title": "カイ・フランク展",
+   "place": "美術館「えき」KYOTO",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "10:00-19:00",
+   "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "tag": "展覧会",
-   "note": "2027/3/28まで",
-   "url": "https://www.walkerplus.com/event/ar0726e622392/",
+   "note": "12/20まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15368",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e622392/"
+    "https://ja.kyoto.travel/event/single.php?event_id=15368"
+   ]
+  },
+  {
+   "title": "是方博邦＋安藤正容 Guitar Duo",
+   "place": "Live Spot RAG",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/20のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15625",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15625"
+   ]
+  },
+  {
+   "title": "デュオ・ムジョー “trans- 1+1”",
+   "place": "京都芸術センター",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/20のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15884",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15884"
+   ]
+  },
+  {
+   "title": "京都市交響楽団「第九コンサート」",
+   "place": "京都コンサートホール",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "12/25-26",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=11167",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=11167"
+   ]
+  },
+  {
+   "title": "野村佐紀子写真展『Lirio』",
+   "place": "Photo Gallery & Photobooks Cafe 芥（Aquta）",
+   "area": "京都市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/27まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15960",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15960"
+   ]
+  },
+  {
+   "title": "我逢人 Language Exchange",
+   "place": "Cafe Neighbors",
+   "area": "京都市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/19・20・26・27開催",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15967",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15967"
+   ]
+  },
+  {
+   "title": "ギア ハッピーシーズン2026",
+   "place": "ギア専用劇場",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/19から2027/1/17まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15920",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15920"
+   ]
+  },
+  {
+   "title": "杉本家住宅一般公開「京商家の正月準備」",
+   "place": "重要文化財 杉本家住宅",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/18-20",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15842",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15842"
+   ]
+  },
+  {
+   "title": "駒井家住宅にピーターラビットがやってきた！",
+   "place": "駒井家住宅",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/27まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16146",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16146"
+   ]
+  },
+  {
+   "title": "高台寺 秋の特別展",
+   "place": "高台寺",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/1/28まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=5027",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5027"
+   ]
+  },
+  {
+   "title": "空也踊躍念仏",
+   "place": "六波羅蜜寺",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "15:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/13-15・19-20・26-30",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=4123",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4123"
+   ]
+  },
+  {
+   "title": "クリスマスボウル（全国高校アメフト決勝）",
+   "place": "たけびしスタジアム京都",
+   "area": "京都市右京区",
+   "pref": "京都",
+   "time": "13:00",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/26のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=15662",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=15662"
+   ]
+  },
+  {
+   "title": "京都ハンナリーズ vs 琉球ゴールデンキングス",
+   "place": "島津アリーナ京都（京都府立体育館）",
+   "area": "京都市北区",
+   "pref": "京都",
+   "time": "14:35-17:00",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/26-27",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16028",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16028"
+   ]
+  },
+  {
+   "title": "上賀茂手づくり市",
+   "place": "上賀茂神社 ならの小川沿い",
+   "area": "京都市北区",
+   "pref": "京都",
+   "time": "9:00-15:00",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/27のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=9217",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=9217"
+   ]
+  },
+  {
+   "title": "同立ブラスソロイスツ 第10回記念演奏会",
+   "place": "京都コンサートホール アンサンブルホールムラタ",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "13:30",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/27のみ",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16054",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16054"
+   ]
+  },
+  {
+   "title": "京都駅ビルにサンタがやってきた！",
+   "place": "京都駅ビル",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "13:00-18:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/12・13・19・20・24",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16057",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16057"
+   ]
+  },
+  {
+   "title": "第1回 四条河原町マルシェ",
+   "place": "京都河原町ガーデン 1F",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "10:00-17:00",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "グルメ",
+   "note": "12/16-19",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=16084",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=16084"
+   ]
+  },
+  {
+   "title": "大福梅の授与",
+   "place": "北野天満宮",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/25まで（なくなり次第終了）",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=2339",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=2339"
+   ]
+  },
+  {
+   "title": "町家ライトアップディナー",
+   "place": "西陣くらしの美術館 冨田屋",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=4434",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4434"
+   ]
+  },
+  {
+   "title": "京都dddギャラリー「Superplay」展",
+   "place": "京都dddギャラリー",
+   "area": "京都市右京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/1/13まで",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=10017",
+   "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=10017"
+   ]
+  },
+  {
+   "title": "びわ湖ホール声楽アンサンブル バロッククリスマス",
+   "place": "京都府立府民ホール アルティ",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "夜",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e616350/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e616350/"
    ]
   },
   {
@@ -748,164 +1671,602 @@
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-26"
    ],
    "tag": "展覧会",
-   "note": "2027/1/23まで",
+   "note": "2027/1/23まで（開館日要確認）",
    "url": "https://www.walkerplus.com/event/ar0726e621374/",
    "sources": [
     "https://www.walkerplus.com/event/ar0726e621374/"
    ]
   },
   {
-   "title": "甘南備山の紅葉",
-   "place": "甘南備山",
-   "area": "京田辺市",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "自然",
-   "note": "12月下旬まで",
-   "url": "https://www.walkerplus.com/event/ar0726e621020/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e621020/"
-   ]
-  },
-  {
-   "title": "笠置山もみじ公園 もみじライトアップ",
-   "place": "府立笠置山自然公園 もみじ公園",
-   "area": "笠置町",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "夜",
-   "note": "12/15まで",
-   "url": "https://www.walkerplus.com/event/ar0726e619425/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e619425/"
-   ]
-  },
-  {
-   "title": "グラフィカルイルミネーションPlus",
-   "place": "京都駅ビル",
-   "area": "京都市下京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "2027/3/31まで",
-   "url": "https://www.walkerplus.com/event/ar0726e17607/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e17607/"
-   ]
-  },
-  {
-   "title": "京都丹波KAMEOKA夢ナリエ",
-   "place": "ききょうの里",
-   "area": "亀岡市",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/26まで",
-   "url": "https://www.walkerplus.com/event/ar0726e612321/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e612321/"
-   ]
-  },
-  {
-   "title": "同志社大学クリスマス・イルミネーション",
-   "place": "同志社大学京田辺キャンパス",
-   "area": "京田辺市",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/26まで",
-   "url": "https://www.walkerplus.com/event/ar0726e621023/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e621023/"
-   ]
-  },
-  {
-   "title": "下鴨神社の紅葉",
-   "place": "下鴨神社",
+   "title": "版と刷りと広告と Printed Matter",
+   "place": "京都工芸繊維大学美術工芸資料館",
    "area": "京都市左京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-19",
+    "2026-12-26"
    ],
-   "tag": "自然",
-   "note": "12月中旬まで",
-   "url": "https://www.walkerplus.com/event/ar0726e154668/",
+   "tag": "展覧会",
+   "note": "2027/1/23まで（開館日要確認）",
+   "url": "https://www.walkerplus.com/event/ar0726e621375/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e154668/"
+    "https://www.walkerplus.com/event/ar0726e621375/"
    ]
   },
   {
-   "title": "フェスティブシーズン・アフタヌーンティー",
-   "place": "ヒルトン京都",
-   "area": "京都市中京区",
+   "title": "ダブルツリーbyヒルトン京都駅 クリスマスアフタヌーンティー",
+   "place": "グローブ ラウンジ",
+   "area": "京都市南区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
    "tag": "グルメ",
-   "note": "2027/1/4まで",
-   "url": "https://www.walkerplus.com/event/ar0726e618480/",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0726e623476/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e618480/"
+    "https://www.walkerplus.com/event/ar0726e623476/"
    ]
   },
   {
-   "title": "Holiday with you 2026",
-   "place": "GOOD NATURE STATION",
+   "title": "鎌谷徹太郎「虚実の閾」",
+   "place": "両足院",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/23まで",
+   "url": "https://www.walkerplus.com/event/ar0726e621618/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e621618/"
+   ]
+  },
+  {
+   "title": "喫茶室かぐら in 京都産業大学",
+   "place": "京都産業大学 むすびわざ館",
    "area": "京都市下京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
+    "2026-12-26"
+   ],
+   "tag": "グルメ",
+   "note": "12/26のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e623591/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e623591/"
+   ]
+  },
+  {
+   "title": "現代美術二等兵「老害駄美術」",
+   "place": "ヴォイスギャラリー",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/19から2027/1/10まで",
+   "url": "https://www.walkerplus.com/event/ar0726e625669/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e625669/"
+   ]
+  },
+  {
+   "title": "綾部夢ライト2026",
+   "place": "あやべグンゼスクエア",
+   "area": "綾部市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/27まで",
+   "url": "https://www.walkerplus.com/event/ar0726e626040/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e626040/"
+   ]
+  },
+  {
+   "title": "新田辺駅前イルミネーション2026",
+   "place": "近鉄新田辺駅西口前",
+   "area": "京田辺市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/24から2027/1/15まで",
+   "url": "https://www.walkerplus.com/event/ar0726e621022/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e621022/"
+   ]
+  },
+  {
+   "title": "同志社大学(京田辺校地) クリスマス・イルミネーション",
+   "place": "同志社大学 京田辺校地",
+   "area": "京田辺市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/1/4まで",
+   "url": "https://www.walkerplus.com/event/ar0726e451380/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e451380/"
+   ]
+  },
+  {
+   "title": "同志社大学(今出川校地) クリスマス・イルミネーション",
+   "place": "同志社大学 今出川校地",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
-   "tag": "行事",
-   "note": "2027/1/11まで",
-   "url": "https://www.walkerplus.com/event/ar0726e419637/",
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0726e451379/",
    "sources": [
-    "https://www.walkerplus.com/event/ar0726e419637/"
+    "https://www.walkerplus.com/event/ar0726e451379/"
+   ]
+  },
+  {
+   "title": "バンビオイルミネーション2026",
+   "place": "JR長岡京駅西口・バンビオ広場公園",
+   "area": "長岡京市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0726e21961/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e21961/"
+   ]
+  },
+  {
+   "title": "MIYAKO Christmas 2026",
+   "place": "ウェスティン都ホテル京都",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/3月中旬まで",
+   "url": "https://www.walkerplus.com/event/ar0726e17618/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e17618/"
+   ]
+  },
+  {
+   "title": "魔法の両手タッピング奏法（京都公演）",
+   "place": "京都 祇園 ピックアップ",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "夜",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e605127/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e605127/"
+   ]
+  },
+  {
+   "title": "劇団うりんこ「ともだちや あいつもともだち」",
+   "place": "長岡京市立中央公民館 市民ホール",
+   "area": "長岡京市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "体験",
+   "note": "12/26のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e618391/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e618391/"
+   ]
+  },
+  {
+   "title": "ダイエー桂南フリーマーケット（12月）",
+   "place": "ダイエー桂南店",
+   "area": "京都市南区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "グルメ",
+   "note": "12/26のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e620852/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e620852/"
+   ]
+  },
+  {
+   "title": "茶づなdeマルシェ（12月）",
+   "place": "茶づな お茶と宇治のまち歴史公園",
+   "area": "宇治市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e624564/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e624564/"
+   ]
+  },
+  {
+   "title": "初めての日本画レッスン",
+   "place": "薬師山美術研究所",
+   "area": "京都市北区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "体験",
+   "note": "12/19から2027/1/11まで（開催日要確認）",
+   "url": "https://www.walkerplus.com/event/ar0726e626704/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e626704/"
+   ]
+  },
+  {
+   "title": "キッズフローリスト～お花屋さん体験",
+   "place": "町家ギャラリーbe京都",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "体験",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e620272/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e620272/"
+   ]
+  },
+  {
+   "title": "陶芸体験「来年の干支 ひつじの置物」",
+   "place": "カインズ木津川店 カルチャー教室",
+   "area": "木津川市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/13・20",
+   "url": "https://www.walkerplus.com/event/ar0726e624390/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e624390/"
+   ]
+  },
+  {
+   "title": "木津川市ええとこ発見フェア",
+   "place": "木津川市内の参加店舗",
+   "area": "木津川市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/22まで",
+   "url": "https://www.walkerplus.com/event/ar0726e626349/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e626349/"
+   ]
+  },
+  {
+   "title": "ヒルトン京都 クリスマスアフタヌーンティー",
+   "place": "ヒルトン京都 ラティスラウンジ",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "2027/1/4まで",
+   "url": "https://www.walkerplus.com/event/ar0726e623474/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e623474/"
+   ]
+  },
+  {
+   "title": "光のページェント TWINKLE JOYO 2026",
+   "place": "城陽市総合運動公園（LOGOS LAND）",
+   "area": "城陽市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0726e450144/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e450144/"
+   ]
+  },
+  {
+   "title": "ホテルグランヴィア京都 クリスマスディナービュッフェ",
+   "place": "ホテルグランヴィア京都",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/19-25",
+   "url": "https://www.walkerplus.com/event/ar0726e448169/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e448169/"
+   ]
+  },
+  {
+   "title": "Kyoto Kitayama Christmas Park 2026",
+   "place": "Re.Nova北山",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0726e627339/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e627339/"
+   ]
+  },
+  {
+   "title": "百貨創作祭 けいはんな記念公園 創作体験と花の時間",
+   "place": "けいはんな記念公園",
+   "area": "相楽郡精華町",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/27のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e616137/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e616137/"
+   ]
+  },
+  {
+   "title": "クリスマスは教会へ",
+   "place": "木幡キリスト福音教会",
+   "area": "宇治市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e624240/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e624240/"
+   ]
+  },
+  {
+   "title": "虹色エコ虫を探そう！冬休みスペシャル",
+   "place": "京エコロジーセンター",
+   "area": "京都市伏見区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "体験",
+   "note": "12/19のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e627279/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e627279/"
+   ]
+  },
+  {
+   "title": "時空を超えて～フルートとリュート/ギター",
+   "place": "遠藤剛熈美術館",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0726e614381/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e614381/"
+   ]
+  },
+  {
+   "title": "舞鶴赤れんがパーク クリスマスマーケット",
+   "place": "舞鶴赤れんがパーク",
+   "area": "舞鶴市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/18-20",
+   "url": "https://illumi.walkerplus.com/detail/ar0726e624302/",
+   "sources": [
+    "https://illumi.walkerplus.com/detail/ar0726e624302/"
+   ]
+  },
+  {
+   "title": "ニデック京都タワー クリスマス2026",
+   "place": "ニデック京都タワー",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://illumi.walkerplus.com/detail/ar0726e332741/",
+   "sources": [
+    "https://illumi.walkerplus.com/detail/ar0726e332741/"
+   ]
+  },
+  {
+   "title": "嵯峨野トロッコ列車 光の幻想列車",
+   "place": "嵯峨野トロッコ列車",
+   "area": "京都市右京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/29まで（12/16運休）",
+   "url": "https://www.walkerplus.com/event/ar0726e449844/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e449844/"
+   ]
+  },
+  {
+   "title": "京都 秋めぐりパスポート",
+   "place": "毘沙門堂・醍醐寺・永観堂ほか",
+   "area": "京都市山科区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/27まで",
+   "url": "https://www.walkerplus.com/event/ar0726e619430/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e619430/"
+   ]
+  },
+  {
+   "title": "没後100年 クロード・モネ展",
+   "place": "アサヒグループ大山崎山荘美術館",
+   "area": "乙訓郡大山崎町",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/4/11まで",
+   "url": "https://www.walkerplus.com/event/ar0726e583819/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e583819/"
+   ]
+  },
+  {
+   "title": "愛のカタチ 幻の春画《稚児草紙》",
+   "place": "福田美術館",
+   "area": "京都市右京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/1/17まで",
+   "url": "https://www.walkerplus.com/event/ar0726e605281/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e605281/"
+   ]
+  },
+  {
+   "title": "ジュエリーは、誰を夢みる",
+   "place": "京都国立近代美術館",
+   "area": "京都市左京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/1/17まで",
+   "url": "https://www.walkerplus.com/event/ar0726e611558/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e611558/"
    ]
   },
   {
@@ -915,35 +2276,16 @@
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "tag": "体験",
+   "tag": "夜",
    "note": "2027/3/31まで",
    "url": "https://www.walkerplus.com/event/ar0726e420057/",
    "sources": [
     "https://www.walkerplus.com/event/ar0726e420057/"
-   ]
-  },
-  {
-   "title": "森の京都ジビエフェア",
-   "place": "森の京都エリアの参加店舗",
-   "area": "亀岡市",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "グルメ",
-   "note": "2027/2/15まで",
-   "url": "https://www.walkerplus.com/event/ar0726e624641/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e624641/"
    ]
   },
   {
@@ -953,10 +2295,10 @@
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/3/31まで",
@@ -966,14 +2308,50 @@
    ]
   },
   {
+   "title": "企画展「あっちもこっちもスズキさん」",
+   "place": "京都水族館",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/28まで",
+   "url": "https://www.walkerplus.com/event/ar0726e618243/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e618243/"
+   ]
+  },
+  {
+   "title": "フェスティブシーズン・アフタヌーンティー",
+   "place": "ヒルトン京都 ラティスラウンジ",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "2027/1/4まで",
+   "url": "https://www.walkerplus.com/event/ar0726e618480/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e618480/"
+   ]
+  },
+  {
    "title": "北欧屋台 meets ヨーロッパのクリスマス",
    "place": "ジェイアール京都伊勢丹 10階",
    "area": "京都市下京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -985,14 +2363,143 @@
    ]
   },
   {
+   "title": "ジェイアール京都伊勢丹のクリスマス2026",
+   "place": "ジェイアール京都伊勢丹",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0726e623593/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e623593/"
+   ]
+  },
+  {
+   "title": "清永安雄 作品展『天花』",
+   "place": "京都写真美術館 ギャラリー・ジャパネスク",
+   "area": "京都市東山区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/27まで",
+   "url": "https://www.walkerplus.com/event/ar0726e612098/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e612098/"
+   ]
+  },
+  {
+   "title": "「絵で知る、もっと楽しむ京都」展",
+   "place": "嵯峨嵐山文華館",
+   "area": "京都市右京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/2/28まで",
+   "url": "https://www.walkerplus.com/event/ar0726e611360/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e611360/"
+   ]
+  },
+  {
+   "title": "ホテルオークラ京都 ウインターイルミネーション",
+   "place": "ホテルオークラ京都",
+   "area": "京都市中京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0726e449559/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e449559/"
+   ]
+  },
+  {
+   "title": "Holiday with you 2026",
+   "place": "GOOD NATURE STATION",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0726e419637/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e419637/"
+   ]
+  },
+  {
+   "title": "グラフィカルイルミネーションPlus",
+   "place": "京都駅ビル",
+   "area": "京都市下京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2027/3/31まで",
+   "url": "https://www.walkerplus.com/event/ar0726e17607/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e17607/"
+   ]
+  },
+  {
+   "title": "第10回 森の京都ジビエフェア",
+   "place": "亀岡市・南丹市ほか参加店舗",
+   "area": "亀岡市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "2027/2/15まで",
+   "url": "https://www.walkerplus.com/event/ar0726e624641/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e624641/"
+   ]
+  },
+  {
    "title": "アグネス・イルミネーション2026",
    "place": "平安女学院大学 京都キャンパス",
    "area": "京都市上京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1004,14 +2511,1614 @@
    ]
   },
   {
+   "title": "京都丹波KAMEOKA夢ナリエ",
+   "place": "ききょうの里",
+   "area": "亀岡市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "12/26まで",
+   "url": "https://www.walkerplus.com/event/ar0726e612321/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e612321/"
+   ]
+  },
+  {
+   "title": "豊嶋泰嗣 演奏活動40周年記念公演",
+   "place": "京都府立府民ホール アルティ",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/12・26",
+   "url": "https://www.walkerplus.com/event/ar0726e617968/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e617968/"
+   ]
+  },
+  {
+   "title": "イルミナイト万博2026",
+   "place": "万博記念公園",
+   "area": "吹田市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/18-20・25-30開催",
+   "url": "https://hikari-kyoen.com/area/program12/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "いばらきイルミフェスタ 灯(AKARI)",
+   "place": "JR茨木駅前周辺ほか",
+   "area": "茨木市",
+   "pref": "大阪",
+   "time": "17:00-23:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0727e397426/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "第28回島本町イルミネーション",
+   "place": "水無瀬駅前～島本駅東側",
+   "area": "三島郡島本町",
+   "pref": "大阪",
+   "time": "17:00-25:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/31まで",
+   "url": "https://hikari-kyoen.com/area/program11/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "瓢箪山イルミネーション2026",
+   "place": "瓢箪山駅前せせらぎ広場",
+   "area": "東大阪市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/31まで",
+   "url": "https://hikari-kyoen.com/area/program17/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "まつばらイルミ2026",
+   "place": "河内松原駅周辺",
+   "area": "松原市",
+   "pref": "大阪",
+   "time": "17:00-25:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/27まで",
+   "url": "https://hikari-kyoen.com/area/program19/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "金剛きらめきイルミネーション2026",
+   "place": "こんGO!パーク・金剛中央公園ほか",
+   "area": "富田林市",
+   "pref": "大阪",
+   "time": "17:00-22:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/17まで",
+   "url": "https://www.walkerplus.com/event/ar0727e617637/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "Wonder Night Hill 2026-2027",
+   "place": "ハーベストの丘",
+   "area": "堺市南区",
+   "pref": "大阪",
+   "time": "17:30-21:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "有料",
+   "url": "https://farm.or.jp/illumination_2026",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "バブルスターナイト",
+   "place": "ハーベストの丘",
+   "area": "堺市南区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "12/26まで",
+   "url": "https://www.walkerplus.com/event/ar0727e624992/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html",
+    "https://www.walkerplus.com/event_list/12/ar0727/eg0055/"
+   ]
+  },
+  {
+   "title": "堺イルミネーション2026",
+   "place": "大小路シンボルロード周辺",
+   "area": "堺市堺区",
+   "pref": "大阪",
+   "time": "17:00-23:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/15まで",
+   "url": "https://hikari-kyoen.com/area/program16/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7",
+    "https://ekitan.com/event/pref-27/mo-dec"
+   ]
+  },
+  {
+   "title": "御堂筋イルミネーション2026",
+   "place": "御堂筋(阪神前～難波西口)",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "17:00頃-25:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/31まで",
+   "url": "https://www.walkerplus.com/event/ar0727e19248/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "大阪城イルミナージュ",
+   "place": "大阪城 西の丸庭園",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2/14まで",
+   "url": "https://www.walkerplus.com/event/ar0727e205972/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "フェスティバルイルミネーション2026",
+   "place": "中之島フェスティバルタワー",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2/28まで",
+   "url": "https://www.walkerplus.com/event/ar0727e52347/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/"
+   ]
+  },
+  {
+   "title": "あべのハルカス 天空のイルミネーション2026",
+   "place": "あべのハルカス",
+   "area": "大阪市阿倍野区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2/28まで",
+   "url": "https://www.walkerplus.com/event/ar0727e207961/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/12/ar0727/es2001/"
+   ]
+  },
+  {
+   "title": "ルミエール・ランタンウォーク2026",
+   "place": "グラビテート大阪",
+   "area": "茨木市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "1/3まで",
+   "url": "https://www.walkerplus.com/event/ar0727e623752/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/"
+   ]
+  },
+  {
+   "title": "ひらかたパーク 光の遊園地",
+   "place": "ひらかたパーク",
+   "area": "枚方市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "特定日開催・要確認",
+   "url": "https://www.walkerplus.com/event/ar0727e90043/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/"
+   ]
+  },
+  {
+   "title": "りんくうプレミアム・アウトレット ウィンターイルミネーション",
+   "place": "りんくうプレミアム・アウトレット",
+   "area": "泉佐野市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "2/24まで",
+   "url": "https://www.enjoytokyo.jp/event/2090150/",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/5/"
+   ]
+  },
+  {
+   "title": "Twilight Fantasy 2026",
+   "place": "大阪ステーションシティ 時空の広場ほか",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://hikari-kyoen.com/area/program02/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "OSAKA光のルネサンス2026",
+   "place": "大阪市役所周辺～中之島公園",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://osaka-chushin.jp/event/65836",
+   "sources": [
+    "https://osaka-chushin.jp/event",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "Christmas Commons",
+   "place": "中之島公園 芝生広場",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "17:00-22:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://osaka-kitena.jp/event/commons/",
+   "sources": [
+    "https://osaka-chushin.jp/event",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "中之島ウエスト・冬ものがたり2026",
+   "place": "中之島ウエスト～ほたるまち港",
+   "area": "大阪市福島区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0727e20240/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727/"
+   ]
+  },
+  {
+   "title": "大阪府庁舎本館 竣工100周年特別点灯",
+   "place": "大阪府庁舎本館",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/18-20のみ",
+   "url": "https://hikari-kyoen.com/area/program26/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "光の中之島クルーズ2026",
+   "place": "八軒家浜船着場発着",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://osaka-chushin.jp/event/65555",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "冬空イルミネーションin田尻歴史館",
+   "place": "田尻歴史館",
+   "area": "泉南郡田尻町",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070100/prs_51284.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "KUBOSO YORU no SEKAI～名宝、夜にめざめる～",
+   "place": "和泉市久保惣記念美術館",
+   "area": "和泉市",
+   "pref": "大阪",
+   "time": "17:00-20:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.ikm-art.jp/information/2026/09/kuboso-yoru-no-sekai-12121225.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "SORAIRO LANTERN FES 2026 Christmas Edition",
+   "place": "難波宮跡公園",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "夜",
+   "note": "12/19のみ",
+   "url": "https://osaka-chushin.jp/event/65670",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "クリスマスマーケットin大阪 てんしば 2026",
+   "place": "てんしば・てんしばi:na",
+   "area": "大阪市天王寺区",
+   "pref": "大阪",
+   "time": "11:00-21:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0727e481604/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7",
+    "https://rurubu.jp/andmore/article/25724"
+   ]
+  },
+  {
+   "title": "阪急うめだ クリスマスマーケット2026",
+   "place": "阪急うめだ本店 9階・祝祭広場",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "グルメ",
+   "note": "9階会場は12/20まで",
+   "url": "https://www.walkerplus.com/event/ar0727e623904/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/12/ar0727/eg0055/",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "MUGI AFTER CHRISTMAS Market 2026",
+   "place": "大阪ベイタワー 2Fアトリウム",
+   "area": "大阪市港区",
+   "pref": "大阪",
+   "time": "12:00-19:00",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "グルメ",
+   "note": "12/26のみ",
+   "url": "https://craft-nexus.com/mugi-after-christmas-market-2026/",
+   "sources": [
+    "https://rurubu.jp/andmore/article/25724"
+   ]
+  },
+  {
+   "title": "にぎわい祭り(フリマ&マルシェ)",
+   "place": "安満遺跡公園",
+   "area": "高槻市",
+   "pref": "大阪",
+   "time": "10:00-15:30",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "12/27のみ",
+   "url": "https://www.fmfm-king.com/amaiseki12-27",
+   "sources": [
+    "https://www.fmfm-king.com/amaiseki12-27"
+   ]
+  },
+  {
+   "title": "OSAKAアート&てづくりバザール VOL.53",
+   "place": "ATCホール",
+   "area": "大阪市住之江区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/19-20",
+   "url": "https://www.walkerplus.com/event/ar0727e616438/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/12/ar0727/eg0055/"
+   ]
+  },
+  {
+   "title": "ヴィンテージマーケット BIG RAG STEP",
+   "place": "心斎橋BIGSTEP 大階段前",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/26-27",
+   "url": "https://osaka-chushin.jp/event/65842",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "Kukakuフェスティバル フリーマーケット",
+   "place": "平野区画整理記念会館",
+   "area": "大阪市平野区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://osaka-chushin.jp/event/65451",
+   "sources": [
+    "https://osaka-chushin.jp/event",
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/7/"
+   ]
+  },
+  {
+   "title": "ZINE COMMUNITY(ジンコミ)",
+   "place": "マイドームおおさか",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://osaka-chushin.jp/event/65323",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "秋の植木市(八幡屋公園)",
+   "place": "八幡屋公園",
+   "area": "大阪市港区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/27まで",
+   "url": "https://www.walkerplus.com/event/ar0727e620142/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html"
+   ]
+  },
+  {
+   "title": "第12回ラーメンEXPO 2026 in 万博公園",
+   "place": "万博記念公園",
+   "area": "吹田市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "グルメ",
+   "note": "指定日開催・12/30まで",
+   "url": "https://www.walkerplus.com/event/ar0727e168898/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://www.enjoytokyo.jp/event/list/pref27/cat09/6/"
+   ]
+  },
+  {
+   "title": "りんくうプレミアム・アウトレットのクリスマス",
+   "place": "りんくうプレミアム・アウトレット",
+   "area": "泉佐野市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/19-20",
+   "url": "https://iko-yo.net/events/617269",
+   "sources": [
+    "https://report.iko-yo.net/articles/36207"
+   ]
+  },
+  {
+   "title": "もりのみやキューズモールBASE クリスマスタウン",
+   "place": "もりのみやキューズモールBASE 1F",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/19-20",
+   "url": "https://osaka-chushin.jp/event/65857",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "心斎橋de大抽選会2026Winter",
+   "place": "心斎橋エリア",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/19-20",
+   "url": "https://osaka-chushin.jp/event/65801",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "TOMICA OWNERS MEETING 2026 大阪",
+   "place": "マイドームおおさか 1F展示ホールA",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/25-27",
+   "url": "https://osaka-chushin.jp/event/65715",
+   "sources": [
+    "https://osaka-chushin.jp/event",
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/7/"
+   ]
+  },
+  {
+   "title": "アミュゼフェスタ in スパワールド",
+   "place": "スパワールド",
+   "area": "大阪市浪速区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "体験",
+   "note": "12/26のみ",
+   "url": "https://www.enjoytokyo.jp/event/2092932/",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/9/"
+   ]
+  },
+  {
+   "title": "LE SSERAFIM TOUR 'PUREFLOW'",
+   "place": "京セラドーム大阪",
+   "area": "大阪市西区",
+   "pref": "大阪",
+   "time": "12/19 17:00・12/20 16:00開演",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/19-20",
+   "url": "https://kyoceradome-osaka.jp/schedule/?cat=concert&monthId=12&yearId=2026",
+   "sources": [
+    "https://kyoceradome-osaka.jp/schedule/?cat=concert&monthId=12&yearId=2026"
+   ]
+  },
+  {
+   "title": "コブクロ LIVE TOUR 2026 霞日和 追加公演",
+   "place": "大阪城ホール",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19公演",
+   "url": "https://live-events.a-jp.org/soko/plc/78.html",
+   "sources": [
+    "https://live-events.a-jp.org/soko/plc/78.html"
+   ]
+  },
+  {
+   "title": "おかあさんといっしょファミリーコンサート 大阪公演",
+   "place": "NHK大阪ホール",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/18-20",
+   "url": "https://osaka-chushin.jp/event/65520",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "大阪コレギウム・ムジクム クリスマス・コンサート",
+   "place": "住友生命いずみホール",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0727e614714/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html",
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/7/"
+   ]
+  },
+  {
+   "title": "大阪芸大グループ クリスマス・ポップスコンサート",
+   "place": "大阪市中央公会堂 大集会室",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "18:00",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19のみ・無料要申込",
+   "url": "https://hikari-kyoen.com/events/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "大阪桐蔭吹奏楽部 サンタコンサート",
+   "place": "SAYAKAホール",
+   "area": "大阪狭山市",
+   "pref": "大阪",
+   "time": "12:15・16:45",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19のみ",
+   "url": "https://www.osakasayama-bunka.jp/genre/live/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "南里沙 クリスマスコンサート2026",
+   "place": "南港サンセットホール",
+   "area": "大阪市住之江区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19のみ",
+   "url": "https://osaka-chushin.jp/event/65747",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "REGGAE CHRISTMAS LIVE",
+   "place": "心斎橋BIGSTEP 大階段前",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://osaka-chushin.jp/event/65845",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "ピアノを弾くサンタクロースのランチタイムコンサート",
+   "place": "MORGEN cafe and gallery +",
+   "area": "豊中市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://www.walkerplus.com/event/ar0727e614730/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html"
+   ]
+  },
+  {
+   "title": "ミュシャ・ノエルコンサート2026",
+   "place": "堺市立文化館 3Fギャラリー",
+   "area": "堺市堺区",
+   "pref": "大阪",
+   "time": "13:00・15:00",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ・要申込",
+   "url": "https://www.sakai-bunshin.com/event/88924/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "クリスマスティータイムコンサート",
+   "place": "アプラたかいし 大ホール",
+   "area": "高石市",
+   "pref": "大阪",
+   "time": "13:30",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "行事",
+   "note": "12/20のみ",
+   "url": "https://appla-hall.jp/event/detail.php?seq=165&tab=0",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "ステージショー Christmas Gnome Night",
+   "place": "ひらかたパーク",
+   "area": "枚方市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "夜",
+   "note": "12/25まで",
+   "url": "https://www.walkerplus.com/event/ar0727e621885/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/12/ar0727/eg0055/"
+   ]
+  },
+  {
+   "title": "森ノ宮映画祭 クリスマスファミリーシネマ",
+   "place": "森ノ宮ピロティホール",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "行事",
+   "note": "12/19のみ",
+   "url": "https://osaka-chushin.jp/event/65859",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "次代育成落語会 守口公演",
+   "place": "守口市立図書館 4F多目的ホール",
+   "area": "守口市",
+   "pref": "大阪",
+   "time": "14:00",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/26のみ",
+   "url": "https://lib-moriguchi.jp/event/?id=208",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "Namiki-za JAZZLIVE",
+   "place": "道頓堀ミュージアム並木座",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26"
+   ],
+   "tag": "行事",
+   "note": "12/26のみ",
+   "url": "https://osaka-chushin.jp/event/65824",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "東野vs山里の2026報告会",
+   "place": "森ノ宮ピロティホール",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-27"
+   ],
+   "tag": "行事",
+   "note": "12/27のみ",
+   "url": "https://osaka-chushin.jp/event/65700",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "ENLIGHTENMENT JAPAN",
+   "place": "大阪市立美術館",
+   "area": "大阪市天王寺区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0727e612701/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/"
+   ]
+  },
+  {
+   "title": "大英博物館日本美術コレクション 百花繚乱",
+   "place": "大阪中之島美術館",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/31まで",
+   "url": "https://www.walkerplus.com/event/ar0727e610720/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727/",
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "NHK日曜美術館50年展",
+   "place": "大阪中之島美術館",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://nakka-art.jp/wp10/wp-content/uploads/2026/03/schedule2026_JP.pdf",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "ルーシー・リー展",
+   "place": "あべのハルカス美術館",
+   "area": "大阪市阿倍野区",
+   "pref": "大阪",
+   "time": "10:00-18:00(土日)",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/26開幕",
+   "url": "https://www.aham.jp/sp/exhibition/lucie_rie/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "名探偵プリキュア!展 大阪会場",
+   "place": "高島屋大阪店 7階催会場",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/26開幕",
+   "url": "https://osaka-chushin.jp/event/65518",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "地獄に堕ちる展",
+   "place": "なんばパークス",
+   "area": "大阪市浪速区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/27まで",
+   "url": "https://www.walkerplus.com/event/ar0727e620360/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "谷小夏 個展「lando」",
+   "place": "なんばパークス 7F パークスホール",
+   "area": "大阪市浪速区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/19-27",
+   "url": "https://osaka-chushin.jp/event/65846",
+   "sources": [
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "ガチャガチャ展 in 大阪",
+   "place": "なんばスカイオ 7F",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/12まで",
+   "url": "https://www.walkerplus.com/event/ar0727e620734/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://www.walkerplus.com/event_list/1220/ar0727/"
+   ]
+  },
+  {
+   "title": "記憶汚染展(大阪)",
+   "place": "谷口悦第二ビル",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/24まで",
+   "url": "https://www.walkerplus.com/event/ar0727e619806/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/"
+   ]
+  },
+  {
+   "title": "細田守の原点/展(大阪)",
+   "place": "グランフロント大阪",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/4まで",
+   "url": "https://www.walkerplus.com/event/ar0727e608142/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://www.walkerplus.com/event_list/1220/ar0727/"
+   ]
+  },
+  {
+   "title": "ALL OF EVANGELION",
+   "place": "ひらかたパーク",
+   "area": "枚方市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/11まで",
+   "url": "https://www.walkerplus.com/event/ar0727e610718/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1227/ar0727/",
+    "https://www.walkerplus.com/event_list/1220/ar0727/"
+   ]
+  },
+  {
+   "title": "北斎・広重づくし",
+   "place": "大阪浮世絵美術館",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/24まで",
+   "url": "https://www.walkerplus.com/event/ar0727e601801/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727/",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "残響シ念展 心斎橋会場",
+   "place": "心斎橋PARCO 14F",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "1/17まで",
+   "url": "https://www.walkerplus.com/event/ar0727e623420/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727100/osaka/eg0120/",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "秀吉、本願寺 そして大坂",
+   "place": "北御堂ミュージアム",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://www.kitamido.or.jp/news/9238/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "コトバの重なる場所",
+   "place": "国立国際美術館",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "",
+   "url": "https://www.nmao.go.jp/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "ねこまみれ展7",
+   "place": "田尻歴史館",
+   "area": "泉南郡田尻町",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/19-20",
+   "url": "https://www.walkerplus.com/event/ar0727e624223/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/weekend/ar0727/12.html"
+   ]
+  },
+  {
+   "title": "茅渟の海 大阪湾 特別展",
+   "place": "きしわだ自然資料館",
+   "area": "岸和田市",
+   "pref": "大阪",
+   "time": "10:00-17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/29から休館",
+   "url": "https://www.city.kishiwada.lg.jp/site/shizenshi/8tokubetsutenchinunoumi.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "太子町山田の名産「茜と紫」",
+   "place": "竹内街道歴史資料館",
+   "area": "南河内郡太子町",
+   "pref": "大阪",
+   "time": "9:30-17:00",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "展覧会",
+   "note": "12/20まで",
+   "url": "https://www.city.tondabayashi.lg.jp/site/furusato-bus/150102.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "2026 My Masterpiece展(IYN選抜作品)",
+   "place": "ギャラリーIYN",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "12/24-28",
+   "url": "https://www.enjoytokyo.jp/event/2086619/",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/7/",
+    "https://ekitan.com/event/pref-27/mo-dec"
+   ]
+  },
+  {
+   "title": "帝国ホテル大阪 クリスマス装飾",
+   "place": "帝国ホテル大阪",
+   "area": "大阪市北区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "夜",
+   "note": "12/28まで",
+   "url": "https://www.enjoytokyo.jp/event/2094188/",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/7/"
+   ]
+  },
+  {
+   "title": "NHK VR「サムライの見た夢」",
+   "place": "大阪歴史博物館",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "3/14まで",
+   "url": "https://www.walkerplus.com/event/ar0727e617043/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727100/osaka/eg0120/",
+    "https://osaka-chushin.jp/event"
+   ]
+  },
+  {
+   "title": "ドーンセンター周遊謎解き「キラリ町と不思議なつぼみ」",
+   "place": "ドーンセンター",
+   "area": "大阪市中央区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "12/27まで・無料",
+   "url": "https://www.walkerplus.com/event/ar0727e614933/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1220/ar0727100/osaka/eg0120/"
+   ]
+  },
+  {
+   "title": "かこむ de こたつ",
+   "place": "ハルカス300",
+   "area": "大阪市阿倍野区",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "3/28まで",
+   "url": "https://www.walkerplus.com/event/ar0727e523301/",
+   "sources": [
+    "https://www.walkerplus.com/event_list/1226/evening/ar0727/eg0000/"
+   ]
+  },
+  {
+   "title": "寺内町 御集印帳づくり",
+   "place": "じないまち交流館",
+   "area": "富田林市",
+   "pref": "大阪",
+   "time": "10:00-15:30",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "休館日要確認",
+   "url": "https://jinaimachi.net/events_cat/cate_jinaimachi_kouryukan/",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "鉄道模型運転会(Nゲージ)",
+   "place": "忠岡町文化会館",
+   "area": "泉北郡忠岡町",
+   "pref": "大阪",
+   "time": "11:00-15:00",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "体験",
+   "note": "12/20のみ・無料",
+   "url": "https://www.town.tadaoka.osaka.jp/soshiki/kyouiku/2_3/25.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "ポインセチア&サンタクロース!",
+   "place": "大阪府立花の文化園",
+   "area": "河内長野市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "自然",
+   "note": "12/27まで",
+   "url": "https://www.enjoytokyo.jp/event/2095503/",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/list/pref27/its18/5/",
+    "https://ekitan.com/event/pref-27/mo-dec"
+   ]
+  },
+  {
+   "title": "多奈川自然観察会「初冬の生きものたち」",
+   "place": "多奈川ビオトープ",
+   "area": "泉南郡岬町",
+   "pref": "大阪",
+   "time": "11:00-12:30",
+   "dates": [
+    "2026-12-19"
+   ],
+   "tag": "自然",
+   "note": "12/19のみ・要申込",
+   "url": "https://www.town.misaki.osaka.jp/soshiki/matidukuri/kikaku/tanagawa/330.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "枚方しぜんハイキング 初冬の里山",
+   "place": "穂谷",
+   "area": "枚方市",
+   "pref": "大阪",
+   "time": "",
+   "dates": [
+    "2026-12-20"
+   ],
+   "tag": "自然",
+   "note": "12/20のみ",
+   "url": "https://nature.or.jp/event/month_12.html",
+   "sources": [
+    "https://note.com/yorimichityou/n/ndec11301e4e7"
+   ]
+  },
+  {
+   "title": "養老瑞水行幸記（歴史体験演劇）",
+   "place": "平城宮いざない館",
+   "area": "奈良市",
+   "pref": "奈良",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "体験",
+   "note": "2027/3/20まで",
+   "url": "https://www.walkerplus.com/event/ar0729e616058/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0729e616058/"
+   ]
+  },
+  {
+   "title": "所蔵品展「西陣織 寛永行幸に想いを馳せて」",
+   "place": "西陣織会館",
+   "area": "京都市上京区",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "tag": "展覧会",
+   "note": "2027/3/28まで",
+   "url": "https://www.walkerplus.com/event/ar0726e622392/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e622392/"
+   ]
+  },
+  {
+   "title": "甘南備山の紅葉",
+   "place": "甘南備山",
+   "area": "京田辺市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "tag": "自然",
+   "note": "12月下旬まで",
+   "url": "https://www.walkerplus.com/event/ar0726e621020/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e621020/"
+   ]
+  },
+  {
+   "title": "同志社大学クリスマス・イルミネーション",
+   "place": "同志社大学京田辺キャンパス",
+   "area": "京田辺市",
+   "pref": "京都",
+   "time": "",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26"
+   ],
+   "tag": "夜",
+   "note": "12/26まで",
+   "url": "https://www.walkerplus.com/event/ar0726e621023/",
+   "sources": [
+    "https://www.walkerplus.com/event/ar0726e621023/"
+   ]
+  },
+  {
    "title": "わたしだけの織物マフラー展",
    "place": "雑貨店おやつ",
    "area": "京都市西京区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19"
    ],
    "tag": "展覧会",
@@ -1022,67 +4129,12 @@
    ]
   },
   {
-   "title": "リアル脱出ゲーム×名探偵コナン",
-   "place": "読売テレビ 10hall",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0727e614233/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e614233/"
-   ]
-  },
-  {
-   "title": "水都大阪かるたデジタルスタンプラリー",
-   "place": "水都大阪エリア",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/18まで",
-   "url": "https://www.walkerplus.com/event/ar0727e606743/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e606743/"
-   ]
-  },
-  {
-   "title": "NHK日曜美術館50年展",
-   "place": "大阪中之島美術館",
-   "area": "大阪市北区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/20まで",
-   "url": "https://www.walkerplus.com/event/ar0727e608656/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e608656/"
-   ]
-  },
-  {
    "title": "ナゾトキ「ぐわ兵衛とアソビ帝国」",
    "place": "浜寺公園",
    "area": "堺市西区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1100,8 +4152,6 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1113,52 +4163,12 @@
    ]
   },
   {
-   "title": "クリスマスマーケット in 大阪 てんしば",
-   "place": "天王寺公園「てんしば」",
-   "area": "大阪市天王寺区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "行事",
-   "note": "12/25まで",
-   "url": "https://www.walkerplus.com/event/ar0727e481604/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e481604/"
-   ]
-  },
-  {
-   "title": "中之島ウエスト・冬ものがたり",
-   "place": "中之島ウエストエリア",
-   "area": "大阪市福島区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/25まで",
-   "url": "https://www.walkerplus.com/event/ar0727e20240/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e20240/"
-   ]
-  },
-  {
    "title": "グランフロント大阪 GRAND WISH CHRISTMAS",
    "place": "グランフロント大阪",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1170,35 +4180,16 @@
    ]
   },
   {
-   "title": "ドーンセンター周遊謎解き",
-   "place": "ドーンセンター",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "12/27まで",
-   "url": "https://www.walkerplus.com/event/ar0727e614933/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e614933/"
-   ]
-  },
-  {
    "title": "「ドアマン・スヌーピー」ランチバイキング",
    "place": "帝国ホテル 大阪",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "12/27まで",
@@ -1214,10 +4205,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "12/27まで",
@@ -1227,35 +4218,16 @@
    ]
   },
   {
-   "title": "御堂筋イルミネーション2026",
-   "place": "御堂筋",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/31まで",
-   "url": "https://www.walkerplus.com/event/ar0727e19248/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e19248/"
-   ]
-  },
-  {
    "title": "OSAKA光のルネサンス 中之島イルミネーションストリート",
    "place": "みおつくしプロムナード",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "夜",
    "note": "12/31まで",
@@ -1265,92 +4237,16 @@
    ]
   },
   {
-   "title": "細田守の原点/展",
-   "place": "グランフロント大阪",
-   "area": "大阪市北区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/4まで",
-   "url": "https://www.walkerplus.com/event/ar0727e608142/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e608142/"
-   ]
-  },
-  {
-   "title": "「ALL OF EVANGELION」30周年記念展",
-   "place": "ひらかたパーク",
-   "area": "枚方市",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/11まで",
-   "url": "https://www.walkerplus.com/event/ar0727e610718/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e610718/"
-   ]
-  },
-  {
-   "title": "北斎・広重づくし",
-   "place": "大阪浮世絵美術館",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/24まで",
-   "url": "https://www.walkerplus.com/event/ar0727e601801/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e601801/"
-   ]
-  },
-  {
-   "title": "記憶汚染展",
-   "place": "谷口悦第二ビル",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/24まで",
-   "url": "https://www.walkerplus.com/event/ar0727e619806/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e619806/"
-   ]
-  },
-  {
    "title": "南大阪リアル謎解きゲーム",
    "place": "葉菜の森",
    "area": "和泉市",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/1/31まで",
@@ -1366,10 +4262,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "夜",
    "note": "2027/2/14まで",
@@ -1379,52 +4275,12 @@
    ]
   },
   {
-   "title": "フェスティバルイルミネーション2026",
-   "place": "中之島フェスティバルタワー",
-   "area": "大阪市北区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "2027/2/28まで",
-   "url": "https://www.walkerplus.com/event/ar0727e52347/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e52347/"
-   ]
-  },
-  {
-   "title": "あべのハルカス 天空のイルミネーション",
-   "place": "あべのハルカス",
-   "area": "大阪市阿倍野区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "2027/2/28まで",
-   "url": "https://www.walkerplus.com/event/ar0727e207961/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e207961/"
-   ]
-  },
-  {
    "title": "『戦慄迷宮：迷』怪異覚醒",
    "place": "ひらかたパーク",
    "area": "枚方市",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1442,10 +4298,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/3/20まで",
@@ -1461,10 +4317,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "2027/3/31まで",
@@ -1480,10 +4336,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/6/30まで",
@@ -1493,90 +4349,12 @@
    ]
   },
   {
-   "title": "ガチャガチャ展 in 大阪",
-   "place": "なんばスカイオ 7F",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/12まで",
-   "url": "https://www.walkerplus.com/event/ar0727e620734/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e620734/"
-   ]
-  },
-  {
-   "title": "大英博物館日本美術コレクション 百花繚乱",
-   "place": "大阪中之島美術館",
-   "area": "大阪市北区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/31まで",
-   "url": "https://www.walkerplus.com/event/ar0727e610720/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e610720/"
-   ]
-  },
-  {
-   "title": "阪急うめだ クリスマスマーケット2026",
-   "place": "阪急うめだ本店 9階",
-   "area": "大阪市北区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "グルメ",
-   "note": "12/25まで",
-   "url": "https://www.walkerplus.com/event/ar0727e623904/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e623904/"
-   ]
-  },
-  {
-   "title": "バブルスターナイト",
-   "place": "ハーベストの丘",
-   "area": "堺市南区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/26まで",
-   "url": "https://www.walkerplus.com/event/ar0727e624992/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e624992/"
-   ]
-  },
-  {
    "title": "Diamor Snow Fantasy 2026",
    "place": "ディアモール大阪",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1594,10 +4372,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "2027/1/11まで",
@@ -1613,8 +4391,6 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1632,10 +4408,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "2027/4/6まで",
@@ -1651,10 +4427,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "グルメ",
    "note": "2027/1/4まで",
@@ -1670,10 +4446,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/3/20まで",
@@ -1689,8 +4465,6 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1702,33 +4476,16 @@
    ]
   },
   {
-   "title": "企画展「おいしい」をつくる",
-   "place": "堺市博物館",
-   "area": "堺市堺区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://www.walkerplus.com/event/ar0727e613735/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e613735/"
-   ]
-  },
-  {
    "title": "ミニステージショー「Glowing Journey」",
    "place": "ひらかたパーク",
    "area": "枚方市",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "体験",
    "note": "2027/4/4まで",
@@ -1738,31 +4495,12 @@
    ]
   },
   {
-   "title": "奈良マラソン2026",
-   "place": "奈良市内・天理市内",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "行事",
-   "note": "12/12・13",
-   "url": "https://narashikanko.or.jp/event/detail_10324.html",
-   "sources": [
-    "https://narashikanko.or.jp/event/detail_10324.html"
-   ]
-  },
-  {
    "title": "ライトアッププロムナード・なら",
    "place": "奈良市内各所",
    "area": "奈良市",
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1771,111 +4509,6 @@
    "url": "https://narashikanko.or.jp/event/detail_10191.html",
    "sources": [
     "https://narashikanko.or.jp/event/detail_10191.html"
-   ]
-  },
-  {
-   "title": "鹿寄せ（12月）",
-   "place": "春日大社境内 飛火野",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "10:00",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "行事",
-   "note": "12/14まで（12/13休み）",
-   "url": "https://naradeer.com/blog/2026/10/01/shikayose-146/",
-   "sources": [
-    "https://naradeer.com/blog/2026/10/01/shikayose-146/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "人間国宝 北村昭斎「工芸の巨人」",
-   "place": "春日大社国宝殿",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "10:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://inori.nara-kankou.or.jp/inori/hihou/kasugataisha/event/v2o5ebl479/",
-   "sources": [
-    "https://inori.nara-kankou.or.jp/inori/hihou/kasugataisha/event/v2o5ebl479/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "ポケットマルシェ in 天平広場 -13th-",
-   "place": "奈良県コンベンションセンター 天平広場",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "9:30〜16:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "グルメ",
-   "note": "12/12・13",
-   "url": "https://www.walkerplus.com/event/ar0729e579678/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0729e579678/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "Nara Christmas Market 2026",
-   "place": "奈良県コンベンションセンター 天平ギャラリー",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "12:00〜",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "グルメ",
-   "note": "12/12・13",
-   "url": "https://store.tsite.jp/nara/event/shop/57781-1055521030.html",
-   "sources": [
-    "https://store.tsite.jp/nara/event/shop/57781-1055521030.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "平城京歴史講座「タネがあかす平城京のくらし」",
-   "place": "平城宮いざない館",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "10:30〜12:00",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12のみ",
-   "url": "https://www.heijo-park.jp/event/rekishikouza261212/",
-   "sources": [
-    "https://www.heijo-park.jp/event/rekishikouza261212/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "ならまちコンサート2026",
-   "place": "ならまちセンター 市民ホール",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "14:00",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/13のみ",
-   "url": "https://naramachi-center.jp/",
-   "sources": [
-    "https://naramachi-center.jp/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
    ]
   },
   {
@@ -1892,23 +4525,6 @@
    "url": "https://www.nadeshikofurima.com/custom16.html",
    "sources": [
     "https://www.nadeshikofurima.com/custom16.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "冬のよさこい祭2026",
-   "place": "平城宮跡歴史公園 遣唐使船前広場",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-20"
-   ],
-   "tag": "行事",
-   "note": "12/20のみ",
-   "url": "https://narayosakoi.com/",
-   "sources": [
-    "https://narayosakoi.com/",
     "https://note.com/yorimichityou/n/nd9caf1cb3725"
    ]
   },
@@ -1936,8 +4552,6 @@
    "pref": "奈良",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -1946,26 +4560,6 @@
    "url": "https://yamatoji.nara-kankou.or.jp/04public/02museum/01north_area/nara-kokuritsuhakubutsukan/event/sleo46h62c/",
    "sources": [
     "https://yamatoji.nara-kankou.or.jp/04public/02museum/01north_area/nara-kokuritsuhakubutsukan/event/sleo46h62c/",
-    "https://yamatoji.nara-kankou.or.jp/003events/?ym=202612&s=date&p=5"
-   ]
-  },
-  {
-   "title": "特別企画展 歌舞音曲の美術",
-   "place": "大和文華館",
-   "area": "奈良市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/12〜2027/1/24",
-   "url": "https://yamatoji.nara-kankou.or.jp/04public/01art/01north_area/yamato-bunkakan/event/o1t90scszb/",
-   "sources": [
-    "https://yamatoji.nara-kankou.or.jp/04public/01art/01north_area/yamato-bunkakan/event/o1t90scszb/",
     "https://yamatoji.nara-kankou.or.jp/003events/?ym=202612&s=date&p=5"
    ]
   },
@@ -1988,54 +4582,12 @@
    ]
   },
   {
-   "title": "秀長と郡山のあゆみ",
-   "place": "郡山城跡 東多聞櫓",
-   "area": "大和郡山市",
-   "pref": "奈良",
-   "time": "10:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/31まで",
-   "url": "https://yamatoji.nara-kankou.or.jp/03history/07castle/02west_area/koriyamajoseki/event/c82dmziky2/",
-   "sources": [
-    "https://yamatoji.nara-kankou.or.jp/03history/07castle/02west_area/koriyamajoseki/event/c82dmziky2/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "舎人親王像 特別公開",
-   "place": "松尾寺",
-   "area": "大和郡山市",
-   "pref": "奈良",
-   "time": "9:00〜16:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/20まで",
-   "url": "https://inori.nara-kankou.or.jp/inori/hihou/matsuodera/event/qlwfa0gj79/",
-   "sources": [
-    "https://inori.nara-kankou.or.jp/inori/hihou/matsuodera/event/qlwfa0gj79/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
    "title": "クリスマスツリー展示",
    "place": "平群町総合文化センター",
    "area": "平群町",
    "pref": "奈良",
    "time": "9:00〜21:00",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -2045,405 +4597,6 @@
    "sources": [
     "https://www.town.heguri.nara.jp/site/kouminkan/7179.html",
     "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "そざいきち「はかる くらべる たしかめる」",
-   "place": "なら歴史芸術文化村",
-   "area": "天理市",
-   "pref": "奈良",
-   "time": "10:30〜/13:30〜",
-   "dates": [
-    "2026-12-13",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "12月の水・日曜",
-   "url": "https://www.pref.nara.lg.jp/site/bunkamura/kids/sozaikichi/2026_hakarukuraberutashikameru.html",
-   "sources": [
-    "https://www.pref.nara.lg.jp/site/bunkamura/kids/sozaikichi/2026_hakarukuraberutashikameru.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "だれもがみんなアーティスト！成果発表展",
-   "place": "なら歴史芸術文化村",
-   "area": "天理市",
-   "pref": "奈良",
-   "time": "10:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/15まで",
-   "url": "https://www.pref.nara.lg.jp/site/bunkamura/event/daremoga-seikaten.html",
-   "sources": [
-    "https://www.pref.nara.lg.jp/site/bunkamura/event/daremoga-seikaten.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "茅葺体験",
-   "place": "なら歴史芸術文化村 歴史的建造物修復工房",
-   "area": "天理市",
-   "pref": "奈良",
-   "time": "10:00〜/13:30〜",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12のみ",
-   "url": "https://www.pref.nara.lg.jp/site/bunkamura/hist/ws/r812_kayabukitaiken.html",
-   "sources": [
-    "https://www.pref.nara.lg.jp/site/bunkamura/hist/ws/r812_kayabukitaiken.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "てんだいフェスタ×みんなの文化フェスタ",
-   "place": "天理駅前広場コフフン",
-   "area": "天理市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "行事",
-   "note": "12/12のみ",
-   "url": "https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/bzh3n32812/event/0cxd0702zw/",
-   "sources": [
-    "https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/bzh3n32812/event/0cxd0702zw/",
-    "https://yamatoji.nara-kankou.or.jp/003events/?ym=202612&s=date&p=5"
-   ]
-  },
-  {
-   "title": "天理教音楽研究会 管楽部 定期演奏会",
-   "place": "やまのべホール",
-   "area": "天理市",
-   "pref": "奈良",
-   "time": "14:00",
-   "dates": [
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "12/20のみ",
-   "url": "https://www.city.tenri.nara.jp/kakuka/kurasibunkabu/shiminkaikan/yamanobe/eventinfo.html",
-   "sources": [
-    "https://www.city.tenri.nara.jp/kakuka/kurasibunkabu/shiminkaikan/yamanobe/eventinfo.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "王寺ハンドベルクリスマスコンサート",
-   "place": "いずみスクエア いずみホール",
-   "area": "王寺町",
-   "pref": "奈良",
-   "time": "14:00",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/13のみ",
-   "url": "https://www.town.oji.nara.jp/kakuka/kyoikuiinkai/bunkakoryuka/event/event_izumisq/4461.html",
-   "sources": [
-    "https://www.town.oji.nara.jp/kakuka/kyoikuiinkai/bunkakoryuka/event/event_izumisq/4461.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "當麻寺中之坊 秋季企画展",
-   "place": "當麻寺中之坊",
-   "area": "葛城市",
-   "pref": "奈良",
-   "time": "9:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/20まで",
-   "url": "https://inori.nara-kankou.or.jp/inori/hihou/taimaderanakanobo/event/92ubcjbidm/",
-   "sources": [
-    "https://inori.nara-kankou.or.jp/inori/hihou/taimaderanakanobo/event/92ubcjbidm/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "合併70周年記念展「平野家は残った」",
-   "place": "田原本青垣生涯学習センター",
-   "area": "田原本町",
-   "pref": "奈良",
-   "time": "9:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/13まで",
-   "url": "https://www.town.tawaramoto.nara.jp/karako_kagi/museum/event/20988.html",
-   "sources": [
-    "https://www.town.tawaramoto.nara.jp/karako_kagi/museum/event/20988.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "安倍文殊院 冬の寺宝展",
-   "place": "安倍文殊院 金閣浮御堂",
-   "area": "桜井市",
-   "pref": "奈良",
-   "time": "9:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/31まで",
-   "url": "https://inori.nara-kankou.or.jp/inori/hihou/abemonjuin/event/v56u2ix3di/",
-   "sources": [
-    "https://inori.nara-kankou.or.jp/inori/hihou/abemonjuin/event/v56u2ix3di/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "ゆるくまわろう！！鉄ロゲ in 桜井市",
-   "place": "桜井市内",
-   "area": "桜井市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12のみ",
-   "url": "https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/6eeb81z0y9/event/xekccro4jy/",
-   "sources": [
-    "https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/6eeb81z0y9/event/xekccro4jy/",
-    "https://yamatoji.nara-kankou.or.jp/003events/?ym=202612&s=date&p=5"
-   ]
-  },
-  {
-   "title": "KASHIHARA Christmas Market 2026",
-   "place": "イオンモール橿原 ウエスト・ビレッジ",
-   "area": "橿原市",
-   "pref": "奈良",
-   "time": "土日11:30〜21:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "グルメ",
-   "note": "12/25まで",
-   "url": "https://christmasmarket.jp/202611-kashihara/",
-   "sources": [
-    "https://christmasmarket.jp/202611-kashihara/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "ウィンターイルミネーション「光と森のSymphony」",
-   "place": "イオンモール橿原 noNIWA広場",
-   "area": "橿原市",
-   "pref": "奈良",
-   "time": "16:30〜21:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "夜",
-   "note": "12/31まで",
-   "url": "https://kashihara.aeonmall.jp/lp/2026winter-info/",
-   "sources": [
-    "https://kashihara.aeonmall.jp/lp/2026winter-info/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "クリスマス弦楽四重奏コンサート",
-   "place": "日本聖公会八木基督教会",
-   "area": "橿原市",
-   "pref": "奈良",
-   "time": "17:00",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12のみ",
-   "url": "https://www.naraken.com/musik/2026/event/23917/",
-   "sources": [
-    "https://www.naraken.com/musik/2026/event/23917/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "まもり つたえる 五條の文化財",
-   "place": "市立五條文化博物館",
-   "area": "五條市",
-   "pref": "奈良",
-   "time": "9:00〜17:00",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/20まで",
-   "url": "https://www.city.gojo.lg.jp/kankou/event/hakubutukan/19803.html",
-   "sources": [
-    "https://www.city.gojo.lg.jp/kankou/event/hakubutukan/19803.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "あらかしミニウィンターフェス2026",
-   "place": "大淀町文化会館",
-   "area": "大淀町",
-   "pref": "奈良",
-   "time": "10:30〜20:00",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "行事",
-   "note": "12/12のみ",
-   "url": "https://www.town.oyodo.lg.jp/0000001035.html",
-   "sources": [
-    "https://www.town.oyodo.lg.jp/0000001035.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "杉と桧の「お正月飾り」づくり",
-   "place": "ホテル杉の湯 ロビー",
-   "area": "川上村",
-   "pref": "奈良",
-   "time": "10:30〜/14:00〜",
-   "dates": [
-    "2026-12-12"
-   ],
-   "tag": "体験",
-   "note": "12/12のみ",
-   "url": "https://g-tourism.jp/program/20261212-2/",
-   "sources": [
-    "https://g-tourism.jp/program/20261212-2/",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "どんぐりを集めよう",
-   "place": "うだ・アニマルパーク",
-   "area": "宇陀市",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "自然",
-   "note": "12/20まで",
-   "url": "https://www.pref.nara.lg.jp/n009/20847.html",
-   "sources": [
-    "https://www.pref.nara.lg.jp/n009/20847.html",
-    "https://note.com/yorimichityou/n/nd9caf1cb3725"
-   ]
-  },
-  {
-   "title": "きらめきマルシェ in 馬見クリスマス",
-   "place": "県営馬見丘陵公園",
-   "area": "広陵町",
-   "pref": "奈良",
-   "time": "",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "グルメ",
-   "note": "12/19〜25",
-   "url": "https://yamatoji.nara-kankou.or.jp/02nature/07park/02west_area/narakenumamikyuryokoen/event/jygbsh31nl/",
-   "sources": [
-    "https://yamatoji.nara-kankou.or.jp/02nature/07park/02west_area/narakenumamikyuryokoen/event/jygbsh31nl/",
-    "https://yamatoji.nara-kankou.or.jp/003events/?ym=202612&s=date&p=5"
-   ]
-  },
-  {
-   "title": "事始め",
-   "place": "祇園など各花街",
-   "area": "京都市東山区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "行事",
-   "note": "12/13のみ",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=5153",
-   "sources": [
-    "https://ja.kyoto.travel/event/single.php?event_id=5153"
-   ]
-  },
-  {
-   "title": "東福茶宴",
-   "place": "東福寺",
-   "area": "京都市東山区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "行事",
-   "note": "12/13のみ",
-   "url": "https://matsurimap.app/ja/event/a25c4312-412b-45ae-8b6d-446685b4545d",
-   "sources": [
-    "https://matsurimap.app/ja/event/a25c4312-412b-45ae-8b6d-446685b4545d",
-    "https://matsurimap.app/ja/events/kyoto-2026-12"
-   ]
-  },
-  {
-   "title": "空也踊躍念仏",
-   "place": "六波羅蜜寺",
-   "area": "京都市東山区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "行事",
-   "note": "12/13〜31",
-   "url": "https://matsurimap.app/ja/event/3a929782-14ef-46f2-af50-2652aebff04b",
-   "sources": [
-    "https://matsurimap.app/ja/event/3a929782-14ef-46f2-af50-2652aebff04b",
-    "https://matsurimap.app/ja/events/kyoto-2026-12"
-   ]
-  },
-  {
-   "title": "大福梅の授与",
-   "place": "北野天満宮",
-   "area": "京都市上京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "行事",
-   "note": "12/13〜25",
-   "url": "https://matsurimap.app/ja/event/6e848bf0-20a8-409c-9b6f-1b9db8ffb1b3",
-   "sources": [
-    "https://matsurimap.app/ja/event/6e848bf0-20a8-409c-9b6f-1b9db8ffb1b3",
-    "https://matsurimap.app/ja/events/kyoto-2026-12"
    ]
   },
   {
@@ -2465,31 +4618,12 @@
    ]
   },
   {
-   "title": "金剛定期能",
-   "place": "金剛能楽堂",
-   "area": "京都市上京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-13"
-   ],
-   "tag": "体験",
-   "note": "12/13のみ",
-   "url": "https://matsurimap.app/ja/event/27f164c5-52d6-48bd-ad52-e635c028adeb",
-   "sources": [
-    "https://matsurimap.app/ja/event/27f164c5-52d6-48bd-ad52-e635c028adeb",
-    "https://matsurimap.app/ja/events/kyoto-2026-12"
-   ]
-  },
-  {
    "title": "吉例顔見世興行",
    "place": "南座",
    "area": "京都市東山区",
    "pref": "京都",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -2499,76 +4633,6 @@
    "sources": [
     "https://matsurimap.app/ja/event/432a613a-e13e-4244-b60a-7b73f88bfceb",
     "https://matsurimap.app/ja/events/kyoto-2026-12"
-   ]
-  },
-  {
-   "title": "Le Marche de Noel 2026",
-   "place": "関西日仏学館 ガーデン",
-   "area": "京都市左京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "グルメ",
-   "note": "12/12・13",
-   "url": "https://www.walkerplus.com/event/ar0726e374194/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0726e374194/"
-   ]
-  },
-  {
-   "title": "京都府立植物園 秋のナイトガーデン",
-   "place": "京都府立植物園",
-   "area": "京都市左京区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "夜",
-   "note": "12/13まで",
-   "url": "https://happyell.co.jp/event/kyoto-botanical-night-garden2026",
-   "sources": [
-    "https://happyell.co.jp/event/kyoto-botanical-night-garden2026",
-    "https://happyell.co.jp/eventkansai?d=2026-12-12"
-   ]
-  },
-  {
-   "title": "大徳寺 秋季特別公開",
-   "place": "大徳寺",
-   "area": "京都市北区",
-   "pref": "京都",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "tag": "展覧会",
-   "note": "12/15まで",
-   "url": "https://happyell.co.jp/event/daitokuji-autumn2026",
-   "sources": [
-    "https://happyell.co.jp/event/daitokuji-autumn2026",
-    "https://happyell.co.jp/eventkansai?d=2026-12-12"
-   ]
-  },
-  {
-   "title": "OSAKAアート＆てづくりバザール VOL.53",
-   "place": "ATCホール",
-   "area": "大阪市住之江区",
-   "pref": "大阪",
-   "time": "10:00〜17:00",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "12/19・20",
-   "url": "https://www.tv-osaka.co.jp/event/makingbazaar/vol53/outline.php",
-   "sources": [
-    "https://marche.pozo.jp/events/93f72aa8-ade5-484b-a52d-4dd6bdc458c3"
    ]
   },
   {
@@ -2589,52 +4653,12 @@
    ]
   },
   {
-   "title": "地獄に堕ちる展",
-   "place": "なんばパークス",
-   "area": "大阪市浪速区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "12/27まで",
-   "url": "https://www.walkerplus.com/event/ar0727e620360/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e620360/"
-   ]
-  },
-  {
-   "title": "ENLIGHTENMENT JAPAN",
-   "place": "大阪市立美術館",
-   "area": "大阪市天王寺区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "展覧会",
-   "note": "2027/1/11まで",
-   "url": "https://www.walkerplus.com/event/ar0727e612701/",
-   "sources": [
-    "https://www.walkerplus.com/event/ar0727e612701/"
-   ]
-  },
-  {
    "title": "中央公会堂プロジェクションマッピング2026",
    "place": "大阪市中央公会堂",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -2653,10 +4677,10 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "夜",
    "note": "2027/2/14まで",
@@ -2673,8 +4697,6 @@
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
     "2026-12-20"
    ],
@@ -2687,36 +4709,16 @@
    ]
   },
   {
-   "title": "NHK VR「サムライの見た夢」",
-   "place": "大阪歴史博物館",
-   "area": "大阪市中央区",
-   "pref": "大阪",
-   "time": "",
-   "dates": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "tag": "体験",
-   "note": "2027/3/14まで",
-   "url": "https://happyell.co.jp/event/nhk-vr-samurais-dream-osaka-2026",
-   "sources": [
-    "https://happyell.co.jp/event/nhk-vr-samurais-dream-osaka-2026",
-    "https://happyell.co.jp/eventkansai?d=2026-12-12"
-   ]
-  },
-  {
    "title": "薬屋のひとりごと×空中庭園展望台",
    "place": "梅田スカイビル",
    "area": "大阪市北区",
    "pref": "大阪",
    "time": "",
    "dates": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
    ],
    "tag": "展覧会",
    "note": "2027/1/11まで",
